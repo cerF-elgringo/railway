@@ -5,6 +5,8 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from tqdm import tqdm  # progress bar
 import os
 
+# trigger redeploy
+
 # ===== CONFIG =====
 POLICY_ID = "a5bb0e5bb275a573d744a021f9b3bff73595468e002755b447e01559"
 BLOCKFROST_API_KEY = "mainnetRd9jSWGXwWWDrJntXTON3rgFygJNGrWt"
